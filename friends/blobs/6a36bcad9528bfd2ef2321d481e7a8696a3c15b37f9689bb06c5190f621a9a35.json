@@ -1,0 +1,16 @@
+{
+"note": "공개 페이지에서 확인한 제출 창구만 넣었어요. 이메일은 지어내지 않아요. Spotify 링크는 Spotify API가 돌려준 것만 써요. Joy가 싫어하는 장르(딥·로파이 하우스, 한국 R&B 인디, 네오소울·얼터너티브 R&B 모음, 인디 하우스, 무난한 장르 모음)와 상업 EDM은 뺐어요. Groover는 큐레이터 한 명에 보통 2 Grooviz(약 2유로)이고, 듣고 답해 주는 것까지만 보장돼요.",
+"at": "2026-12-03",
+"src": ["https://groover.co/en/lp/experimental-electronic/playlist/", "https://groover.co/en/lp/experimental-electronic/radio/", "https://electronica.org.uk/electronic-spotify-playlists/essential-electronica-playlist/", "https://mixmag.asia/read/submit-music-essential-listening-feature-2026-local"],
+"list": [
+{ "name": "Essential Electronica", "by": "Frequency State (영국)", "g": "막 나온 실험·레프트필드 전자, 실험과 플로어 사이", "kind": "플레이리스트", "sub": "https://electronica.org.uk/submissions/", "cost": "무료", "how": "사이트 제출 폼. 실리는 건 보장되지 않아요." },
+{ "name": "Essential Listening 2026", "by": "Mixmag Asia", "g": "하우스·미니멀·앰비언트, IDM과 클럽 사이의 실험", "kind": "매체", "sub": "https://shimmering-cart-35e.notion.site/3515c52e5e2b8043986ff68715ae55e2", "cost": "무료", "how": "아시아 기반 아티스트 대상이라 서울에서 바로 낼 수 있어요. 뽑히면 인스타에도 소개돼요." },
+{ "name": "Just Good CREATIVE Music", "by": "CMPLEX (벨기에)", "g": "IDM·일렉트로니카·앰비언트·UK 개러지, 메인스트림 EDM은 사양", "kind": "플레이리스트", "sub": "https://groover.co/en/influencer/profile/0.cmplex/", "cost": "Groover 약 2유로", "how": "Spotify 팔로워 약 5,300명. 매우 까다롭고, 실리면 최소 한 달 유지돼요." },
+{ "name": "CITIZEN:KANE", "by": "레이블·플레이리스트·라디오", "g": "실험 전자·앰비언트·애시드·테크노·실험 재즈", "kind": "라디오", "sub": "https://groover.co/en/influencer/profile/0.fungo/", "cost": "Groover 약 2유로", "how": "레이블도 같이 운영해서 데모 창구로도 쓸 수 있어요." },
+{ "name": "MixCult Radio", "by": "MixCult Records와 산하 레이블", "g": "실험 전자·앰비언트·덥·미니멀·트립합", "kind": "라디오", "sub": "https://groover.co/en/influencer/profile/0.mixcult-records-radio-and-sub-labels/", "cost": "Groover 약 2유로", "how": "라디오와 레이블을 같이 봐요." },
+{ "name": "Eurico", "by": "부커·라디오", "g": "실험 전자·앰비언트·일렉트로니카·실험 재즈", "kind": "라디오", "sub": "https://groover.co/en/influencer/profile/18e168.eurico/", "cost": "Groover 약 2유로", "how": "부킹도 하는 사람이라 공연 쪽으로 이어질 수 있어요." },
+{ "name": "Madben", "by": "라디오·DJ", "g": "실험 전자·일렉트로니카·애시드·테크노", "kind": "라디오", "sub": "https://groover.co/en/influencer/profile/0.madben/", "cost": "Groover 약 2유로", "how": "DJ가 직접 틀 곡을 골라요." },
+{ "name": "Wanderlust", "by": "플레이리스트 큐레이터", "g": "실험 전자·일렉트로니카·미니멀·테크노·트립합", "kind": "플레이리스트", "sub": "https://groover.co/en/influencer/profile/0.wanderlust/", "cost": "Groover 약 2유로", "how": "" },
+{ "name": "LGW25 - Curated by Valentina Magaletti", "by": "leguesswho", "g": "실험·앰비언트 (Le Guess Who? 페스티벌)", "kind": "플레이리스트", "url": "https://open.spotify.com/playlist/0ObQyEGv7EishP2ZF63vAM?utm_source=anthropic&utm_medium=claude&go=1&nap_web=1&request_id=2b51866b-4929-4184-9fe1-9fc237bb9c57", "how": "제출 창구는 없어요. 페스티벌 큐레이션 결을 참고하는 용도예요." }
+]
+}

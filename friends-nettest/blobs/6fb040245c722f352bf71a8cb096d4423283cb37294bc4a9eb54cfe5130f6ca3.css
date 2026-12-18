@@ -1,0 +1,72 @@
+@font-face{font-family:OQuiet;src:url(./fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:OHangul;src:url(./fonts/PretendardVariable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:OSleeve;src:url(./assets/instrument-serif-latin-400-normal-DnYpCC2O.woff2) format("woff2");font-weight:400;font-display:swap}
+@layer listening {
+:root{--quiet:OQuiet,OHangul,system-ui,sans-serif;--sleeve:OSleeve,OHangul,serif;--f:var(--quiet)!important;--ui:var(--quiet)!important}
+body,:where(body *:not(:is(svg,svg *,canvas,code,pre,kbd,.mark,.mark *,.glitch,.glitch *,[aria-hidden=true] [data-icon],[class*="icon"],[data-icon],.flag))){
+ font-family:var(--quiet)!important;font-kerning:normal;font-optical-sizing:auto
+}
+:where(p,li,dd,label,input,textarea,select,.pre-n,.ch-meta,.ch-hint,.ch-row,.npt,.arc-find){font-weight:410;letter-spacing:-.004em}
+:is(button,[role=button],input[type=submit],input[type=button],.pre-b,.ch-link,.wv-ab,.rplay,.keepbox,.mlist a){
+ font-weight:450!important;letter-spacing:.008em!important;font-kerning:normal;-webkit-font-smoothing:antialiased
+}
+:is(button,[role=button],a[href],input,select,textarea,[tabindex]):focus-visible{outline:1px solid currentColor!important;outline-offset:3px!important}
+:is(button,[role=button]):not(:disabled,[aria-disabled=true]):active{filter:brightness(.91)}
+:is(.ch-btn,.pre-b,.ch-link,.wv-ab,.rplay,.ch-nav button,.mlist button){
+ transition:color .24s ease,background-color .24s ease,box-shadow .24s ease,opacity .24s ease,filter .16s ease
+}
+:is(.ch-btn,.pre-b,.ch-link,.wv-ab,.rplay,.ch-nav button,.mlist button):hover{transition-duration:.34s}
+:is(.ch-btn,.wv-ab,.pre-b,.ch-link,.rplay){border-radius:999px!important}
+.ch-btn:not(.ghost){background:#f1eee8!important;color:#211f24!important;box-shadow:none!important;padding:12px 21px!important}
+.ch-btn.ghost{box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 32%,transparent)!important}
+.pre-p:not(.na,.busy,.ok,.retry) .pre-b{border:0!important;box-shadow:inset 0 0 0 1px #231f293d;padding:9px 15px!important;font-size:13px!important}
+.pre-p:not(.na,.busy,.ok,.retry) .pre-b:hover{background:#25222b!important;color:#fffdf8!important}
+:is(.ch-link,.rplay,.wv-ab,.ch-nav button):hover{background-color:color-mix(in srgb,currentColor 8%,transparent)}
+:is(h1:not(.mark),h2,h3,h4,strong,b,.ch-h2,.pm-aname,.lp-n,.npt b){font-weight:500!important;letter-spacing:-.016em!important}
+:is(h1:not(.mark),.pre-in h2,.panel h2,.ch-feat b,.escv .esc-t,.ch-full h1,.ch-hero h1,.lp-n,.pm-aname,.ch-snow h2){
+ font-family:var(--sleeve)!important;font-weight:400!important;letter-spacing:0!important;text-wrap:balance
+}
+.escv .esc-t{padding-left:0!important;line-height:1.14!important}
+:is(.ch-head h1,.ch-full h1,.ch-hero h1,.pre-in h2,.panel h2){line-height:1.14!important}
+:is(.ch-meta,.ch-hint,.ch-card small,.ch-row .d,.ch-row .n,.pre-n,.ch-sub p){font-weight:430!important;letter-spacing:0!important}
+:is(time,.ch-row .d,.ch-row .n,.ch-time){font-variant-numeric:tabular-nums!important}
+.srch #q{font-weight:430!important;letter-spacing:.012em!important}
+.srch #q::placeholder{font-weight:390!important;letter-spacing:.055em!important}
+@media(prefers-reduced-motion:reduce){:is(button,[role=button],.pre-b,.wv-ab,.rplay){transition-duration:0s!important}}
+}
+@layer listening {
+
+#og-lh{font:400 16px/1.3 var(--sleeve)!important;letter-spacing:.07em!important}
+.origin .og-lo{font-weight:390!important;letter-spacing:-.01em!important;text-decoration:none!important}
+.origin .og-lo.on{font-weight:430!important}
+.origin .og-lo:focus-visible{outline:none!important;box-shadow:none!important}
+.origin .og-go{font-weight:420!important}
+:where(.ch-row,.mlist,.pre-list,.ch-nav,.wv-act) :is(button,b,span):lang(ko){letter-spacing:0!important}
+}
+@layer listening {
+html.pres #res{box-sizing:border-box!important;width:min(430px,calc(100vw - 166px))!important;max-width:none!important;right:auto!important}
+html.pres #res button{gap:10px!important;overflow-wrap:anywhere;min-width:0}
+html.pres #res small{min-width:0;flex:1 1 72px!important}
+html.pres #res .rplay{flex:0 0 auto!important;white-space:nowrap!important;letter-spacing:.045em!important}
+html.pres #res .rplay svg{flex:none}
+@media(max-width:540px){html.pres #res{left:auto!important;position:fixed!important;inset:56px 16px auto 16px!important;width:auto!important}}
+}
+@layer listening {
+html.atm .atm-fog[data-atmk=prof]{display:none!important}
+.ppanel{
+ --atm-ink:#f7f5f4!important;--atm-glow:transparent!important;--pm2:#dddbe1!important;
+ color:#f7f5f4!important;background:rgba(25,23,32,.9)!important;
+ backdrop-filter:none!important;filter:none!important;mask-image:none!important;
+ text-shadow:none!important;box-shadow:none!important
+}
+.ppanel :is(button,.pin,.pl,.pm,.pg,.pk,.pt,.pt small,.pcons,.pmsg){color:var(--atm-ink,#f7f5f4)!important;text-shadow:none!important;filter:none!important}
+.ppanel :is(.pl,.pm,.pg,.pk,.pt small,.pcons,.pmsg){font-size:12px!important;line-height:1.45!important;color:#dddbe1!important}
+.ppanel .plang [aria-checked=true]{box-shadow:inset 0 -1px currentColor!important}
+:is(.og-in,input.ch-find,.srch #q,.ppanel .pin):focus-visible{outline:none!important;box-shadow:inset 0 -1px currentColor!important}
+@media(forced-colors:active){:is(.og-in,input.ch-find,.srch #q,.ppanel .pin):focus-visible{outline:1px solid Highlight!important}}
+}
+
+@layer listening {
+html body .origin .og-lang .og-lo:focus-visible,html body .origin .og-lang .og-lo:focus{outline:none!important;border:none!important;box-shadow:none!important;background:none!important}
+html body .origin .og-lang .og-lo:focus-visible{color:#17151c!important}
+}

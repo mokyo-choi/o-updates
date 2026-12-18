@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "publisher": "O · Joy",
+ "app": "com.joy.o.friends.nettest",
+ "channel": "friends-nettest",
+ "date": "2026-12-18T09:51:09.374Z",
+ "web": {
+  "version": "0.9.63",
+  "shell": 1,
+  "url": "https://mokyo-choi.github.io/o-updates/friends-nettest/web-0.9.63.json",
+  "size": 24383,
+  "sha256": "8d795112ad6e8ecaa989c7ce168e43701cd704e2a991549f7946cf66bb98dfc6"
+ }
+}

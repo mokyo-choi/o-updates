@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "publisher": "O · Joy",
+ "app": "com.joy.o.friends",
+ "channel": "friends",
+ "date": "2026-12-18T09:51:31.743Z",
+ "web": {
+  "version": "0.9.62",
+  "shell": 1,
+  "url": "https://mokyo-choi.github.io/o-updates/friends/web-0.9.62.json",
+  "size": 24383,
+  "sha256": "90f7c635c1b38f0b2819638f33ec66e2a85bfb8a80c5f2f2da64e6ba4852c184"
+ }
+}

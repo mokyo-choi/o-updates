@@ -1,0 +1,575 @@
+{
+"note": "공개 정보(공식 사이트·공개 기사). 개인 연락처 없음.",
+"points": [
+{
+"kind": "radio",
+"name": "NTS Radio",
+"city": "런던",
+"url": "https://www.nts.live",
+"ig": "ntslive",
+"note": "2채널 인디·실험 라디오. 믹스 공모를 열 때가 있어요"
+},
+{
+"kind": "radio",
+"name": "Rinse FM",
+"city": "런던",
+"url": "https://www.rinse.fm",
+"ig": "rinsefm",
+"note": "UK 베이스·클럽의 본진"
+},
+{
+"kind": "radio",
+"name": "Refuge Worldwide",
+"city": "베를린",
+"url": "https://refugeworldwide.com",
+"ig": "refugeworldwide",
+"note": "커뮤니티 라디오, 정보 페이지에 쇼 제안 안내"
+},
+{
+"kind": "radio",
+"name": "Worldwide FM",
+"city": "런던",
+"url": "https://worldwidefm.net",
+"ig": "worldwidefm",
+"note": "Gilles Peterson이 세운 방송"
+},
+{
+"kind": "radio",
+"name": "BBC Radio 6 Music",
+"city": "런던",
+"url": "https://www.bbc.co.uk/6music",
+"ig": "bbc6music",
+"note": "영국 공영 대안 음악 채널"
+},
+{
+"kind": "radio",
+"name": "BBC Introducing",
+"city": "런던",
+"url": "https://www.bbc.co.uk/introducing",
+"ig": "bbcintroducing",
+"note": "업로더로 직접 곡 제출(영국 거주자)"
+},
+{
+"kind": "radio",
+"name": "Dublab",
+"city": "LA",
+"url": "https://www.dublab.com",
+"ig": "dublab",
+"note": "LA 비영리 웹 라디오"
+},
+{
+"kind": "radio",
+"name": "KEXP",
+"city": "시애틀",
+"url": "https://www.kexp.org",
+"ig": "kexp",
+"note": "인디·라이브 세션"
+},
+{
+"kind": "radio",
+"name": "KCRW",
+"city": "LA",
+"url": "https://www.kcrw.com",
+"ig": "kcrw",
+"note": "Morning Becomes Eclectic"
+},
+{
+"kind": "radio",
+"name": "WFMU",
+"city": "뉴욕",
+"url": "https://wfmu.org",
+"ig": "wfmu",
+"note": "프리폼 라디오의 전설"
+},
+{
+"kind": "radio",
+"name": "The Lot Radio",
+"city": "뉴욕",
+"url": "https://www.thelotradio.com",
+"ig": "thelotradio",
+"note": "브루클린 컨테이너 라디오"
+},
+{
+"kind": "radio",
+"name": "Montez Press Radio",
+"city": "뉴욕",
+"url": "https://radio.montezpress.com",
+"ig": "montezpressradio",
+"note": "예술·실험"
+},
+{
+"kind": "radio",
+"name": "Cashmere Radio",
+"city": "베를린",
+"url": "https://cashmereradio.com",
+"ig": "cashmereradio",
+"note": "실험·앰비언트"
+},
+{
+"kind": "radio",
+"name": "Kiosk Radio",
+"city": "브뤼셀",
+"url": "https://kioskradio.com",
+"ig": "kioskradio",
+"note": "공원 키오스크 라디오"
+},
+{
+"kind": "radio",
+"name": "Radio 80000",
+"city": "뮌헨",
+"url": "https://soundcloud.com/radio80000",
+"ig": "radio80000",
+"note": "클럽·실험"
+},
+{
+"kind": "radio",
+"name": "Rádio Quântica",
+"city": "리스본",
+"url": "https://www.radioquantica.com",
+"ig": "radioquantica",
+"note": "퀴어·클럽 커뮤니티"
+},
+{
+"kind": "radio",
+"name": "Noods Radio",
+"city": "브리스톨",
+"url": "https://noodsradio.com",
+"ig": "noodsradio",
+"note": "브리스톨 언더그라운드"
+},
+{
+"kind": "radio",
+"name": "Balamii",
+"city": "런던",
+"url": "https://balamii.com",
+"ig": "balamii",
+"note": "사우스 런던 커뮤니티"
+},
+{
+"kind": "radio",
+"name": "Threads Radio",
+"city": "런던",
+"url": "https://threadsradio.com",
+"ig": "threadsradio",
+"note": "이스트 런던 커뮤니티"
+},
+{
+"kind": "radio",
+"name": "Radio Raheem",
+"city": "밀라노",
+"url": "https://radioraheem.it",
+"ig": "radioraheem",
+"note": "밀라노 독립 라디오"
+},
+{
+"kind": "radio",
+"name": "Oroko Radio",
+"city": "아크라",
+"url": "https://oroko.live",
+"ig": "orokoradio",
+"note": "서아프리카 독립 라디오 (현재 휴방 공지)"
+},
+{
+"kind": "radio",
+"name": "Radio Alhara",
+"city": "베들레헴",
+"url": "https://www.radioalhara.net",
+"ig": "radioalhara",
+"note": "팔레스타인 커뮤니티 라디오"
+},
+{
+"kind": "radio",
+"name": "Hong Kong Community Radio",
+"city": "홍콩",
+"url": "https://hkcr.bandcamp.com",
+"ig": "hkcommunityradio",
+"note": "홍콩 언더그라운드"
+},
+{
+"kind": "radio",
+"name": "Seoul Community Radio",
+"city": "서울",
+"url": "https://seoulcommunityradio.com",
+"ig": "seoulcommunityradio",
+"note": "서울 언더그라운드 클럽·실험의 중심"
+},
+{
+"kind": "radio",
+"name": "Triple J Unearthed",
+"city": "시드니",
+"url": "https://www.triplejunearthed.com",
+"ig": "triplejunearthed",
+"note": "호주 신인 업로드 플랫폼"
+},
+{
+"kind": "radio",
+"name": "FBi Radio",
+"city": "시드니",
+"url": "https://www.fbiradio.com",
+"ig": "fbiradio",
+"note": "시드니 독립 라디오"
+},
+{
+"kind": "radio",
+"name": "Intergalactic FM",
+"city": "헤이그",
+"url": "https://www.intergalactic.fm",
+"ig": "intergalacticfm",
+"note": "일렉트로·이탈로"
+},
+{
+"kind": "media",
+"name": "Bandcamp Daily",
+"city": "온라인",
+"url": "https://daily.bandcamp.com",
+"ig": "bandcamp",
+"note": "밴드캠프 편집부 추천"
+},
+{
+"kind": "media",
+"name": "The Quietus",
+"city": "런던",
+"url": "https://thequietus.com",
+"ig": "thequietus",
+"note": "실험·아방"
+},
+{
+"kind": "media",
+"name": "The Wire",
+"city": "런던",
+"url": "https://www.thewire.co.uk",
+"ig": "thewiremagazine",
+"note": "실험 음악 잡지"
+},
+{
+"kind": "media",
+"name": "Crack Magazine",
+"city": "브리스톨",
+"url": "https://crackmagazine.net",
+"ig": "crackmagazine",
+"note": "클럽·인디 문화"
+},
+{
+"kind": "media",
+"name": "Pitchfork",
+"city": "뉴욕",
+"url": "https://pitchfork.com",
+"ig": "pitchfork",
+"note": "리뷰·뉴스"
+},
+{
+"kind": "media",
+"name": "Dazed",
+"city": "런던",
+"url": "https://www.dazeddigital.com",
+"ig": "dazed",
+"note": "음악·패션 문화"
+},
+{
+"kind": "media",
+"name": "Resident Advisor",
+"city": "런던",
+"url": "https://ra.co",
+"ig": "residentadvisor",
+"note": "클럽·이벤트"
+},
+{
+"kind": "media",
+"name": "The Line of Best Fit",
+"city": "런던",
+"url": "https://www.thelineofbestfit.com",
+"ig": "thelineofbestfit",
+"note": "인디 신곡 소개"
+},
+{
+"kind": "anr",
+"name": "Stephen Christian",
+"org": "Warp",
+"city": "런던",
+"url": "https://warp.net",
+"ig": null,
+"note": "Warp의 A&R 총괄",
+"src": "https://www.itsnicethat.com/articles/mixtape-stephen-christian-warp"
+},
+{
+"kind": "anr",
+"name": "Steve Beckett",
+"org": "Warp",
+"city": "런던",
+"url": "https://warp.net",
+"ig": null,
+"note": "Warp 공동 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Caroline Simionescu-Marin",
+"org": "XL Recordings",
+"city": "런던",
+"url": "https://xlrecordings.com",
+"ig": null,
+"note": "XL A&R",
+"src": "https://prod.musicweek.com/labels/read/uk-rap-is-flipping-the-music-industry-on-its-head-says-xl-a-r-caroline-simionescu-marin/068202"
+},
+{
+"kind": "anr",
+"name": "Richard Russell",
+"org": "XL Recordings",
+"city": "런던",
+"url": "https://xlrecordings.com",
+"ig": null,
+"note": "XL 대표",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Kode9",
+"org": "Hyperdub",
+"city": "런던",
+"url": "https://hyperdub.net",
+"ig": "kode9",
+"note": "Hyperdub 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Bill Kouligas",
+"org": "PAN",
+"city": "베를린",
+"url": "https://www.pan-act.com",
+"ig": null,
+"note": "PAN 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Laurence Bell",
+"org": "Domino",
+"city": "런던",
+"url": "https://www.dominomusic.com",
+"ig": null,
+"note": "Domino 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Caius Pawson",
+"org": "Young",
+"city": "런던",
+"url": "https://www.young.london",
+"ig": null,
+"note": "Young 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Nic Tasker",
+"org": "AD 93",
+"city": "런던",
+"url": "https://ad93.net",
+"ig": null,
+"note": "AD 93(옛 Whities) 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Loke Rahbek",
+"org": "Posh Isolation",
+"city": "코펜하겐",
+"url": "https://poshisolation.com",
+"ig": null,
+"note": "Posh Isolation 공동 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Robin Carolan",
+"org": "Tri Angle",
+"city": "뉴욕",
+"url": "https://triangle-records.bandcamp.com",
+"ig": null,
+"note": "Tri Angle 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Caleb Braaten",
+"org": "Sacred Bones",
+"city": "뉴욕",
+"url": "https://www.sacredbonesrecords.com",
+"ig": null,
+"note": "Sacred Bones 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Joel Leoschke",
+"org": "Kranky",
+"city": "시카고",
+"url": "https://kranky.net",
+"ig": null,
+"note": "Kranky 공동 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Matt Werth",
+"org": "RVNG Intl.",
+"city": "뉴욕",
+"url": "https://igetrvng.com",
+"ig": null,
+"note": "RVNG Intl. 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Flying Lotus",
+"org": "Brainfeeder",
+"city": "LA",
+"url": "https://brainfeeder.net",
+"ig": "flyinglotus",
+"note": "Brainfeeder 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Sam Valenti IV",
+"org": "Ghostly International",
+"city": "앤아버",
+"url": "https://ghostly.com",
+"ig": null,
+"note": "Ghostly 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Shlom Sviri",
+"org": "Modern Love",
+"city": "맨체스터",
+"url": "https://modern-love.co.uk",
+"ig": null,
+"note": "Modern Love 운영",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Lee Gamble",
+"org": "UIQ",
+"city": "런던",
+"url": "https://uiq.bandcamp.com",
+"ig": null,
+"note": "UIQ 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Rabit",
+"org": "Halcyon Veil",
+"city": "휴스턴",
+"url": "https://halcyonveil.bandcamp.com",
+"ig": null,
+"note": "Halcyon Veil 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Chino Amobi",
+"org": "NON Worldwide",
+"city": "리치먼드",
+"url": "https://nonworldwide.bandcamp.com",
+"ig": null,
+"note": "NON 공동 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Kingdom",
+"org": "Fade to Mind",
+"city": "LA",
+"url": "https://fadetomind.bandcamp.com",
+"ig": null,
+"note": "Fade to Mind 공동 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Gerard Cosloy",
+"org": "Matador",
+"city": "뉴욕",
+"url": "https://www.matadorrecords.com",
+"ig": null,
+"note": "Matador 공동 대표",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Geoff Travis",
+"org": "Rough Trade",
+"city": "런던",
+"url": "https://www.roughtraderecords.com",
+"ig": null,
+"note": "Rough Trade 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Jonathan Poneman",
+"org": "Sub Pop",
+"city": "시애틀",
+"url": "https://www.subpop.com",
+"ig": null,
+"note": "Sub Pop 공동 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Daniel Miller",
+"org": "Mute",
+"city": "런던",
+"url": "https://mute.com",
+"ig": null,
+"note": "Mute 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Dan Koretzky",
+"org": "Drag City",
+"city": "시카고",
+"url": "https://www.dragcity.com",
+"ig": null,
+"note": "Drag City 공동 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Jamie Oborne",
+"org": "Dirty Hit",
+"city": "런던",
+"url": "https://dirtyhit.co.uk",
+"ig": null,
+"note": "Dirty Hit 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Darius Van Arman",
+"org": "Jagjaguwar",
+"city": "블루밍턴",
+"url": "https://jagjaguwar.com",
+"ig": null,
+"note": "Secretly Group 공동 설립자",
+"src": null
+},
+{
+"kind": "anr",
+"name": "Alec Empire",
+"org": "Digital Hardcore Recordings",
+"city": "베를린",
+"url": "https://digitalhardcore.bandcamp.com",
+"ig": null,
+"note": "DHR 설립자",
+"src": null
+}
+]
+}

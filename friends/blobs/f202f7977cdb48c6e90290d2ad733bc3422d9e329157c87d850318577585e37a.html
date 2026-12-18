@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><script id="spoons-mac-oauth">try{var k='spoons.oauth.cfg',c=JSON.parse(localStorage.getItem(k)||'{}');if(!c.spotify)c.spotify='81b9a8c7dab64d9385d8a8dc734d756f';if(!c.google)c.google='678256089947-e1p3e6su0ablic57jteqbmdkh6fk8hpu.apps.googleusercontent.com';localStorage.setItem(k,JSON.stringify(c));}catch(e){}</script>
+<link rel="stylesheet" href="./listening.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="World">
+<title>World</title>
+<meta name="description" content="취향 탐색 어드바이저. 내 취향을 지도로 펼치고, 다음에 들을 것을 제안해요.">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-DEV4H2Ky.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="./assets/i18n-M3t8ByUS.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-CeYe4jd4.js">
+  <link rel="modulepreload" crossorigin href="./assets/linked-B358ung3.js">
+  <link rel="modulepreload" crossorigin href="./assets/preview-DcNvBplw.js">
+  <link rel="modulepreload" crossorigin href="./assets/player-b1t4pnWo.js">
+  <link rel="modulepreload" crossorigin href="./assets/tags-BGIQXD2C.js">
+  <link rel="modulepreload" crossorigin href="./assets/library-D8CXMpGu.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-ChVimLxi.css">
+</head>
+<body>
+<header class="top">
+  <h1 class="mark">World</h1>
+  <div class="srch">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="q" type="search" placeholder="아티스트나 장르" aria-label="아티스트·장르 검색" autocomplete="off">
+    <ul id="res" role="listbox"></ul>
+  </div>
+  <nav class="tools" aria-label="기능">
+    <button data-v="taste" aria-pressed="false" title="오늘의 World (S)" aria-label="오늘의 World (S)"><svg viewBox="0 0 24 24"><path d="M12 3v6M12 15v6M3 12h6M15 12h6M6.3 6.3l3.5 3.5M14.2 14.2l3.5 3.5M6.3 17.7l3.5-3.5M14.2 9.8l3.5-3.5"/></svg><span>World</span></button>
+    <button data-v="labels" aria-pressed="false" title="레이블 매칭 (L)" aria-label="레이블 매칭 (L)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg><span>레이블</span></button>
+    <button data-v="dream" aria-pressed="false" title="피칭·페스티벌" aria-label="피칭·페스티벌"><svg viewBox="0 0 24 24"><path d="M4 20l6-14 4 8 2-4 4 10z"/></svg><span>피칭·페스티벌</span></button>
+    <button data-v="discover" aria-pressed="false" title="발굴" aria-label="발굴"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg><span>발굴</span></button>
+    <button data-v="ig" aria-pressed="false" title="인스타 관계" aria-label="인스타 관계"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8v.1"/></svg><span>인스타</span></button>
+    <button data-v="link" aria-pressed="false" title="계정 연결" aria-label="계정 연결"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>연결</span></button>
+    <button data-v="xulux" aria-pressed="false" title="XULUX와 주고받기" aria-label="XULUX와 주고받기"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.2 9.2a4.6 4.6 0 0 1 3.4-2.6"/></svg><span>XULUX</span></button>
+    <button data-v="report" aria-pressed="false" title="취향 리포트" aria-label="취향 리포트"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>리포트</span></button>
+    <button data-v="judged" aria-pressed="false" title="판정 기록" aria-label="판정 기록"><svg viewBox="0 0 24 24"><path d="M7 11v9H4v-9zM7 11l4-8c1.7 0 2.5 1 2.2 2.6L12.6 9H19a2 2 0 0 1 2 2.3l-1.2 6.4A3 3 0 0 1 16.9 20H7"/></svg><span>판정</span><b id="judgedN" hidden></b></button>
+    <button data-v="export" aria-pressed="false" title="내보내기" aria-label="내보내기"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><span>내보내기</span></button>
+    <button id="plb" title="플레이어" aria-label="플레이어"><svg viewBox="0 0 24 24"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span>플레이어</span></button>
+    <button id="snd" title="소리" aria-label="소리 켜기·끄기"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w1" d="M15.5 9a4 4 0 0 1 0 6"/><path class="w2" d="M18 6.5a7.5 7.5 0 0 1 0 11"/><path class="mx" d="M16 9.5l5 5M21 9.5l-5 5"/></svg><span>소리</span></button>
+    <button id="prof" type="button" aria-pressed="false" aria-label="나 · 프로필"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c1.2-3.6 4-5.4 7-5.4s5.8 1.8 7 5.4"/></svg><span>나</span></button>
+    <button data-v="about" aria-pressed="false" title="읽는 법" aria-label="읽는 법"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>읽는 법</span></button>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="stage" id="stage">
+    <div id="load">지도를 그리는 중…</div>
+    <div class="void" aria-hidden="true"><i class="haze"></i><i class="rain"></i><i class="streak s1"></i><i class="streak s2"></i><i class="streak s3"></i><i class="streak s4"></i><i class="night"></i><i class="stars"></i></div>
+    <div id="scene" role="img" aria-label="흰 구는 장르가 태어난 도시, 검은 구는 아티스트가 활동하는 도시"></div>
+    <div class="legend" hidden><button data-focus="genre"><i class="w"></i><b>PERSONA</b><span id="capG"></span></button><button data-focus="artist"><i class="k"></i><b>ARTIST</b><span id="capA"></span></button></div>
+  </div>
+  <aside class="panel" id="panel" aria-live="polite"><button class="grip" id="grip" aria-label="패널 크게·작게"></button><button class="x" id="px" aria-label="닫기">×</button><div id="pc"></div></aside>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

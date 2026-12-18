@@ -1,0 +1,616 @@
+{
+"note": "Joy 취향(실험·아방가르드·클럽 전자·얼터너티브) 위주 페스티벌. 이름·도시·시기·성격은 공개 정보 기준이고 날짜는 해마다 바뀌어요. 부킹·지원 창구는 공식 사이트 Contact에서 확인하세요(지어낸 이메일 없음).",
+"at": "2026-12-03",
+"list": [
+{
+"name": "Le Guess Who?",
+"city": "위트레흐트",
+"country": "네덜란드",
+"month": "11월",
+"tags": [
+"experimental",
+"avant",
+"jazz",
+"folk",
+"drone",
+"global"
+],
+"desc": "아티스트가 큐레이션하는 실험·아방가르드·월드 음악 축제",
+"url": "https://leguesswho.nl",
+"ig": "leguesswho"
+},
+{
+"name": "Club To Club (C2C)",
+"city": "토리노",
+"country": "이탈리아",
+"month": "11월",
+"tags": [
+"club",
+"electronic",
+"experimental",
+"pop",
+"avant"
+],
+"desc": "아방 팝과 클럽 전자음악을 잇는 토리노의 겨울 축제",
+"url": "https://www.clubtoclub.it",
+"ig": "clubtoclub"
+},
+{
+"name": "Unsound",
+"city": "크라쿠프",
+"country": "폴란드",
+"month": "10월",
+"tags": [
+"experimental",
+"club",
+"techno",
+"bass",
+"ambient",
+"avant"
+],
+"desc": "해마다 주제를 정하는 실험·클럽 음악 축제, 뉴욕 등 해외판도 열어요",
+"url": "https://www.unsound.pl",
+"ig": "unsoundfestival"
+},
+{
+"name": "CTM Festival",
+"city": "베를린",
+"country": "독일",
+"month": "1–2월",
+"tags": [
+"experimental",
+"club",
+"sound art",
+"avant",
+"electronic"
+],
+"desc": "모험적인 음악과 사운드 아트, 트랜스미디알레와 함께",
+"url": "https://www.ctm-festival.de",
+"ig": "ctmfestival"
+},
+{
+"name": "Berlin Atonal",
+"city": "베를린",
+"country": "독일",
+"month": "8월",
+"tags": [
+"experimental",
+"techno",
+"drone",
+"ambient",
+"audiovisual"
+],
+"desc": "발전소(Kraftwerk)에서 여는 어둡고 거대한 시청각 축제",
+"url": "https://www.berlin-atonal.com",
+"ig": "berlinatonal"
+},
+{
+"name": "Sónar",
+"city": "바르셀로나",
+"country": "스페인",
+"month": "6월",
+"tags": [
+"electronic",
+"club",
+"audiovisual",
+"pop"
+],
+"desc": "낮(Sónar by Day)과 밤으로 나뉘는 전자음악·디지털 아트 축제",
+"url": "https://sonar.es",
+"ig": "sonarfestival"
+},
+{
+"name": "Dekmantel",
+"city": "암스테르담",
+"country": "네덜란드",
+"month": "7–8월",
+"tags": [
+"club",
+"techno",
+"house",
+"experimental",
+"ambient"
+],
+"desc": "숲속 무대의 클럽 음악 축제, 실험 무대(Selectors 등)도 있어요",
+"url": "https://www.dekmantelfestival.com",
+"ig": "dekmantelfestival"
+},
+{
+"name": "Rewire",
+"city": "헤이그",
+"country": "네덜란드",
+"month": "4월",
+"tags": [
+"experimental",
+"avant",
+"electronic",
+"contemporary"
+],
+"desc": "실험·현대음악·전자음악을 극장과 교회에서",
+"url": "https://www.rewirefestival.nl",
+"ig": "rewirefestival"
+},
+{
+"name": "Terraforma",
+"city": "밀라노",
+"country": "이탈리아",
+"month": "7월",
+"tags": [
+"experimental",
+"ambient",
+"club",
+"sustainable"
+],
+"desc": "빌라 아르코나티 정원에서 여는 지속가능 실험 음악 축제",
+"url": "https://www.terraformafestival.com",
+"ig": "terraformafestival"
+},
+{
+"name": "Waking Life",
+"city": "크라투",
+"country": "포르투갈",
+"month": "6월",
+"tags": [
+"club",
+"experimental",
+"techno",
+"house"
+],
+"desc": "호숫가에서 길게 이어지는 실험적 클럽 축제",
+"url": "https://wakinglife.pt",
+"ig": "wakinglifeportugal"
+},
+{
+"name": "Meakusma",
+"city": "오이펜",
+"country": "벨기에",
+"month": "9월",
+"tags": [
+"experimental",
+"dub",
+"ambient",
+"club"
+],
+"desc": "작은 도시 전체에서 여는 덥·실험·클럽 음악 축제",
+"url": "https://www.meakusma.org",
+"ig": "meakusma"
+},
+{
+"name": "Nuits Sonores",
+"city": "리옹",
+"country": "프랑스",
+"month": "5월",
+"tags": [
+"electronic",
+"club",
+"house",
+"techno"
+],
+"desc": "도시 곳곳에서 낮과 밤으로 여는 전자음악 축제",
+"url": "https://www.nuits-sonores.com",
+"ig": "nuitssonores"
+},
+{
+"name": "Positive Education",
+"city": "생테티엔",
+"country": "프랑스",
+"month": "11월",
+"tags": [
+"techno",
+"experimental",
+"club",
+"noise"
+],
+"desc": "어둡고 실험적인 테크노·노이즈 축제",
+"url": "https://www.positiveeducation.fr",
+"ig": "positiveeducationfestival"
+},
+{
+"name": "Intonal",
+"city": "말뫼",
+"country": "스웨덴",
+"month": "4월",
+"tags": [
+"experimental",
+"electronic",
+"ambient",
+"club"
+],
+"desc": "스칸디나비아의 실험 전자음악 축제",
+"url": "https://intonal.se",
+"ig": "intonalfestival"
+},
+{
+"name": "Norbergfestival",
+"city": "노르베리",
+"country": "스웨덴",
+"month": "7월",
+"tags": [
+"experimental",
+"techno",
+"noise",
+"drone"
+],
+"desc": "옛 광산 시설에서 여는 실험 전자음악 축제",
+"url": "https://www.norbergfestival.com",
+"ig": "norbergfestival"
+},
+{
+"name": "Ultima",
+"city": "오슬로",
+"country": "노르웨이",
+"month": "9월",
+"tags": [
+"contemporary",
+"experimental",
+"avant"
+],
+"desc": "현대음악과 실험 음악 축제",
+"url": "https://ultima.no",
+"ig": "ultimafestival"
+},
+{
+"name": "Borealis",
+"city": "베르겐",
+"country": "노르웨이",
+"month": "3월",
+"tags": [
+"experimental",
+"contemporary",
+"sound art"
+],
+"desc": "실험 음악과 사운드 아트 축제",
+"url": "https://www.borealisfestival.no",
+"ig": "borealisfestival"
+},
+{
+"name": "Insomnia",
+"city": "트롬쇠",
+"country": "노르웨이",
+"month": "10월",
+"tags": [
+"electronic",
+"experimental",
+"club"
+],
+"desc": "북극권의 전자음악 축제",
+"url": "https://insomniafestival.no",
+"ig": "insomniafestival"
+},
+{
+"name": "Semibreve",
+"city": "브라가",
+"country": "포르투갈",
+"month": "10월",
+"tags": [
+"experimental",
+"electronic",
+"audiovisual"
+],
+"desc": "실험 전자음악과 디지털 아트",
+"url": "https://www.semibreve.pt",
+"ig": "semibrevefestival"
+},
+{
+"name": "Lunchmeat",
+"city": "프라하",
+"country": "체코",
+"month": "9월",
+"tags": [
+"audiovisual",
+"experimental",
+"club"
+],
+"desc": "시청각 공연 중심의 전자음악 축제",
+"url": "https://lunchmeatfestival.cz",
+"ig": "lunchmeatfestival"
+},
+{
+"name": "Supersonic",
+"city": "버밍엄",
+"country": "영국",
+"month": "6월",
+"tags": [
+"experimental",
+"noise",
+"metal",
+"drone"
+],
+"desc": "헤비·노이즈·실험 음악 축제",
+"url": "https://supersonicfestival.com",
+"ig": "supersonicfest"
+},
+{
+"name": "Freerotation",
+"city": "웨일스",
+"country": "영국",
+"month": "7월",
+"tags": [
+"house",
+"techno",
+"club"
+],
+"desc": "작고 친밀한 하우스·테크노 축제",
+"url": "https://www.freerotation.com",
+"ig": "freerotationfestival"
+},
+{
+"name": "Nyege Nyege",
+"city": "진자",
+"country": "우간다",
+"month": "9월",
+"tags": [
+"club",
+"electronic",
+"african",
+"experimental"
+],
+"desc": "동아프리카 언더그라운드 클럽 음악의 중심, 레이블 Nyege Nyege Tapes",
+"url": "https://nyegenyege.com",
+"ig": "nyege_nyege"
+},
+{
+"name": "MUTEK",
+"city": "몬트리올",
+"country": "캐나다",
+"month": "8월",
+"tags": [
+"electronic",
+"audiovisual",
+"experimental"
+],
+"desc": "전자음악과 디지털 창작 축제, 도쿄·멕시코시티 등 해외판도 있어요",
+"url": "https://montreal.mutek.org",
+"ig": "mutekmtl"
+},
+{
+"name": "Big Ears",
+"city": "녹스빌",
+"country": "미국",
+"month": "3월",
+"tags": [
+"experimental",
+"jazz",
+"avant",
+"contemporary"
+],
+"desc": "재즈·현대음악·실험 음악을 넘나드는 축제",
+"url": "https://bigearsfestival.org",
+"ig": "bigearsfestival"
+},
+{
+"name": "Movement",
+"city": "디트로이트",
+"country": "미국",
+"month": "5월",
+"tags": [
+"techno",
+"house",
+"club"
+],
+"desc": "테크노의 고향 디트로이트의 전자음악 축제",
+"url": "https://movementfestival.com",
+"ig": "movementdetroit"
+},
+{
+"name": "Nrmal",
+"city": "멕시코시티",
+"country": "멕시코",
+"month": "3월",
+"tags": [
+"experimental",
+"alternative",
+"club",
+"latin"
+],
+"desc": "라틴아메리카 얼터너티브·실험 음악 축제",
+"url": "https://nrmal.net",
+"ig": "nrmal"
+},
+{
+"name": "Novas Frequências",
+"city": "리우데자네이루",
+"country": "브라질",
+"month": "12월",
+"tags": [
+"experimental",
+"electronic",
+"avant"
+],
+"desc": "브라질의 실험 음악 축제",
+"url": "https://novasfrequencias.com",
+"ig": "novasfrequencias"
+},
+{
+"name": "MUTEK.JP",
+"city": "도쿄",
+"country": "일본",
+"month": "12월",
+"tags": [
+"electronic",
+"audiovisual",
+"experimental"
+],
+"desc": "MUTEK의 도쿄판",
+"url": "https://mutek.jp",
+"ig": "mutek.jp"
+},
+{
+"name": "Rainbow Disco Club",
+"city": "시즈오카",
+"country": "일본",
+"month": "4–5월",
+"tags": [
+"house",
+"club",
+"disco",
+"techno"
+],
+"desc": "후지산 기슭 숲속의 하우스·클럽 축제",
+"url": "https://www.rainbowdiscoclub.com",
+"ig": "rainbowdiscoclub"
+},
+{
+"name": "Organik",
+"city": "화롄",
+"country": "대만",
+"month": "4월",
+"tags": [
+"house",
+"techno",
+"club"
+],
+"desc": "바닷가 협곡의 소규모 언더그라운드 클럽 축제",
+"url": "https://organikfestival.com",
+"ig": "organikfestival"
+},
+{
+"name": "Wonderfruit",
+"city": "파타야",
+"country": "태국",
+"month": "12월",
+"tags": [
+"club",
+"experimental",
+"house",
+"ambient"
+],
+"desc": "예술·지속가능성을 함께하는 들판 축제",
+"url": "https://www.wonderfruit.co",
+"ig": "wonderfruitfestival"
+},
+{
+"name": "Dark Mofo",
+"city": "호바트",
+"country": "호주",
+"month": "6월",
+"tags": [
+"experimental",
+"noise",
+"avant",
+"art"
+],
+"desc": "MONA 미술관이 여는 한겨울 실험 예술·음악 축제",
+"url": "https://darkmofo.net.au",
+"ig": "darkmofo"
+},
+{
+"name": "The Air House",
+"city": "남이섬(가평)",
+"country": "한국",
+"month": "5월",
+"tags": [
+"techno",
+"house",
+"ambient",
+"club"
+],
+"desc": "남이섬에서 여는 언더그라운드 전자음악 캠핑 축제 (O.cult 2026)",
+"url": "",
+"ig": "the_airhouse"
+},
+{
+"name": "Moment",
+"city": "덴카와(나라)",
+"country": "일본",
+"month": "7월",
+"tags": [
+"ambient",
+"house",
+"nature",
+"club"
+],
+"desc": "해발 800m 산속의 음악·자연 축제 (O.cult 2026)",
+"url": "",
+"ig": "moment_jp"
+},
+{
+"name": "rural",
+"city": "후쿠시마",
+"country": "일본",
+"month": "7월",
+"tags": [
+"techno",
+"club",
+"experimental"
+],
+"desc": "사운드 시스템과 딥 테크노로 알려진 야외 축제 (O.cult·RA)",
+"url": "",
+"ig": "rural.jp"
+},
+{
+"name": "Labyrinth",
+"city": "미나카미(군마)",
+"country": "일본",
+"month": "10월",
+"tags": [
+"techno",
+"club"
+],
+"desc": "라인업을 공개하지 않는 오래된 테크노 축제, Funktion-One 사운드",
+"url": "https://www.mindgames.jp",
+"ig": ""
+},
+{
+"name": "Chun You",
+"city": "메이산(쓰촨)",
+"country": "중국",
+"month": "4월",
+"tags": [
+"electronic",
+"club",
+"alternative",
+"community"
+],
+"desc": "전자음악·밴드·쓰촨 전통극까지 섞는 공동체 축제 (O.cult 2026)",
+"url": "",
+"ig": "chunyoufestival"
+},
+{
+"name": "Playtime Festival",
+"city": "울란바토르",
+"country": "몽골",
+"month": "7월",
+"tags": [
+"alternative",
+"electronic",
+"rock"
+],
+"desc": "몽골에서 가장 오래된 국제 음악·예술 축제",
+"url": "https://playtimefestival.com",
+"ig": ""
+},
+{
+"name": "Wonderfruit Chapters: Kyoto",
+"city": "교토",
+"country": "일본",
+"month": "10월",
+"tags": [
+"experimental",
+"club",
+"ambient"
+],
+"desc": "Wonderfruit의 작은 큐레이션판",
+"url": "https://wonderfruitchapters.co",
+"ig": ""
+},
+{
+"name": "Kolour",
+"city": "후아힌·방콕",
+"country": "태국",
+"month": "4–5월",
+"tags": [
+"house",
+"techno",
+"club"
+],
+"desc": "특이한 장소에서 여는 방콕 하우스·테크노 크루의 축제",
+"url": "",
+"ig": "wearekolour"
+}
+],
+"src": [
+"https://ocultmag.com/2026/04/07/asias-best-boutique-electronic-music-festivals-in-2026/",
+"https://ra.co/features/4412"
+]
+}
